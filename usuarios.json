@@ -1,0 +1,23 @@
+[
+  {
+    "id": 201,
+    "nombre": "Natt Administradora",
+    "correo": "natt.admin@minstore.com",
+    "password": "Xmpp2026!",
+    "rol": "Administrador"
+  },
+  {
+    "id": 202,
+    "nombre": "Eduaardo Vendedor",
+    "correo": "eduardo.v@minstore.com",
+    "password": "Flexbox123@",
+    "rol": "Vendedor"
+  },
+  {
+    "id": 203,
+    "nombre": "kai  Cliente",
+    "correo": "kai.c@minstore.com",
+    "password": "Hardware99#",
+    "rol": "Cliente"
+  }
+]
